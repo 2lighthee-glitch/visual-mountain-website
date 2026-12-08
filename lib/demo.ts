@@ -16,9 +16,10 @@ export const demoProjects: Project[] = [
   {
     "_id": "demo-1",
     "title": "Warmth in Motion",
-    "information": { "type": "AI Fashion Film", "creativeDirection": "Visual Mountain", "concept": "Warmth in Motion", "visualStyle": "Minimalism & Warm Tones", "technique": "AI Film & Motion Graphics", "format": "16:9 / Digital Film" },
+    "videoUrl": "/assets/bose_music3.mp4",
+    "information": { "type": "AI Fashion Film", "creativeDirection": "Visual Mountain", "concept": "Warmth in Motion", "visualStyle": "Dynamic Rhythm & Warm Light", "technique": "AI Film & Motion Graphics", "format": "16:9 / Digital Film" },
     "category": "brand",
-    "description": "쉐르파 소재의 질감과 보온감을 미니멀한 모션, 난색 팔레트, 감각적인 제품 클로즈업으로 표현하는 의류 광고 콘셉트입니다.",
+    "description": "운동의 리듬과 흐르는 움직임을 따뜻한 빛과 세련된 3D 모션으로 표현한 젝시믹스 제품 영상입니다. 액티브웨어의 편안함과 역동적인 에너지를 자연스러운 카메라 워크와 감각적인 제품 디테일로 담아냈습니다.",
     "theme": "sherpa",
     "coverUrl": "/assets/아이보리 셰르파 재킷 클로즈업.png",
     "coverAlt": "아이보리 셰르파 재킷 클로즈업",
